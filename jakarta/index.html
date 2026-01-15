@@ -1,0 +1,1560 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ManasikLab: Platform umrah terpercaya dengan perlindungan escrow, panduan berbasis ilmu, dan jaminan kualitas. Ibadah tenang, hati tenang.">
+    <meta name="keywords" content="umrah, travel umrah, PPIU, escrow umrah, umrah aman, panduan umrah, haji umrah">
+    <meta name="author" content="ManasikLab">
+    <meta name="robots" content="index, follow">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://manasiklab.com">
+    <meta property="og:title" content="ManasikLab: Umrah Sesuai Sunnah, Terencana Secara Ilmiah">
+    <meta property="og:description" content="Platform umrah dengan escrow protection, panduan fiqih, dan quality assurance. Lindungi dana Anda, ibadah dengan tenang.">
+    <meta property="og:image" content="https://manasiklab.com/og-image.png">
+    <meta property="og:site_name" content="ManasikLab">
+    <meta property="og:locale" content="id_ID">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ManasikLab: Umrah Sesuai Sunnah, Terencana Secara Ilmiah">
+    <meta name="twitter:description" content="Platform umrah terpercaya dengan perlindungan escrow dan panduan berbasis ilmu.">
+    <meta name="twitter:image" content="https://manasiklab.com/og-image.png">
+    
+    <link rel="icon" type="image/x-icon" href="https://manasiklab.com/favicon.ico">
+    <link rel="apple-touch-icon" href="https://manasiklab.com/apple-touch-icon.png">
+    
+    <title>ManasikLab: Umrah Sesuai Sunnah, Terencana Secara Ilmiah</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <style>
+        :root {
+            --color-primary: #004D40;
+            --color-secondary: #37474F;
+            --color-accent: #C5A065;
+            --color-success: #28A745;
+            --color-warning: #DC3545;
+            --color-bg: #F9F7F2;
+            --color-surface: #FFFFFF;
+            --color-text: #1F2121;
+            --color-text-light: #626C7C;
+            --font-serif: 'Playfair Display', serif;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            --spacing-xs: 8px;
+            --spacing-sm: 16px;
+            --spacing-md: 24px;
+            --spacing-lg: 32px;
+            --spacing-xl: 48px;
+            --radius: 8px;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
+            --shadow-md: 0 4px 6px rgba(0,0,0,0.07);
+            --shadow-lg: 0 10px 15px rgba(0,0,0,0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            color: var(--color-text);
+            background-color: var(--color-bg);
+            line-height: 1.6;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            color: var(--color-primary);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #003530;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--font-serif);
+            line-height: 1.3;
+            margin-bottom: var(--spacing-md);
+        }
+
+        h1 { font-size: clamp(32px, 5vw, 56px); }
+        h2 { font-size: clamp(24px, 4vw, 40px); }
+        h3 { font-size: clamp(20px, 3vw, 28px); }
+        h4 { font-size: 20px; }
+
+        p {
+            margin-bottom: var(--spacing-sm);
+            color: var(--color-text-light);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-sm);
+        }
+
+        /* Header & Navigation */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: var(--color-surface);
+            box-shadow: var(--shadow-sm);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: var(--spacing-sm) 0;
+        }
+
+        .logo {
+            font-family: var(--font-serif);
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--color-primary);
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-xs);
+        }
+
+        .nav-links {
+            display: none;
+            gap: var(--spacing-lg);
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--color-text);
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        @media (min-width: 768px) {
+            .nav-links {
+                display: flex;
+            }
+        }
+
+        .nav-cta {
+            background: var(--color-primary);
+            color: white;
+            padding: var(--spacing-xs) var(--spacing-sm);
+            border-radius: var(--radius);
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.3s ease;
+        }
+
+        .nav-cta:hover {
+            background: #003530;
+            color: white;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #004D40 0%, #00695C 100%);
+            color: white;
+            padding: var(--spacing-xl) 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            color: white;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .hero-subtitle {
+            font-size: clamp(16px, 2vw, 20px);
+            margin-bottom: var(--spacing-lg);
+            opacity: 0.95;
+        }
+
+        .hero-cta {
+            display: inline-block;
+            background: var(--color-accent);
+            color: var(--color-primary);
+            padding: var(--spacing-sm) var(--spacing-lg);
+            border-radius: var(--radius);
+            font-weight: 700;
+            font-size: 16px;
+            margin-right: var(--spacing-sm);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .hero-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+            color: var(--color-primary);
+        }
+
+        .hero-secondary-cta {
+            display: inline-block;
+            border: 2px solid var(--color-accent);
+            color: var(--color-accent);
+            padding: var(--spacing-sm) var(--spacing-lg);
+            border-radius: var(--radius);
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .hero-secondary-cta:hover {
+            background: rgba(197, 160, 101, 0.1);
+            color: var(--color-accent);
+        }
+
+        @media (max-width: 600px) {
+            .hero-cta, .hero-secondary-cta {
+                display: block;
+                margin: var(--spacing-sm) auto;
+                width: 100%;
+            }
+        }
+
+        /* Value Proposition */
+        .value-props {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--spacing-lg);
+            margin: var(--spacing-xl) 0;
+        }
+
+        .prop-card {
+            background: var(--color-surface);
+            padding: var(--spacing-lg);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+            border-left: 4px solid var(--color-primary);
+            transition: box-shadow 0.3s ease;
+        }
+
+        .prop-card:hover {
+            box-shadow: var(--shadow-md);
+        }
+
+        .prop-icon {
+            font-size: 32px;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .prop-card h3 {
+            color: var(--color-primary);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .prop-card p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        /* Section Spacing */
+        section {
+            padding: var(--spacing-xl) 0;
+        }
+
+        section.alt-bg {
+            background: var(--color-surface);
+        }
+
+        /* Two Column Layout */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--spacing-lg);
+            align-items: center;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--spacing-lg);
+        }
+
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-lg);
+        }
+
+        /* Cards & Lists */
+        .feature-card {
+            background: var(--color-surface);
+            padding: var(--spacing-lg);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+            text-align: center;
+        }
+
+        .feature-card h3 {
+            color: var(--color-primary);
+        }
+
+        .feature-number {
+            display: inline-block;
+            background: var(--color-primary);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .checklist {
+            list-style: none;
+        }
+
+        .checklist li {
+            padding: var(--spacing-xs) 0;
+            padding-left: 32px;
+            position: relative;
+            color: var(--color-text-light);
+        }
+
+        .checklist li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--color-success);
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        /* Pricing Table */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: var(--spacing-lg);
+            margin: var(--spacing-lg) 0;
+        }
+
+        .pricing-card {
+            background: var(--color-surface);
+            padding: var(--spacing-lg);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+            border-top: 4px solid var(--color-primary);
+            text-align: center;
+        }
+
+        .pricing-card.featured {
+            border-top-color: var(--color-accent);
+            transform: scale(1.05);
+            position: relative;
+        }
+
+        .pricing-card.featured::before {
+            content: "PILIHAN TERPOPULER";
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--color-accent);
+            color: var(--color-primary);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 12px;
+        }
+
+        .price {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin: var(--spacing-md) 0;
+        }
+
+        .price-unit {
+            font-size: 14px;
+            color: var(--color-text-light);
+            display: block;
+        }
+
+        .pricing-features {
+            text-align: left;
+            margin: var(--spacing-md) 0;
+            font-size: 14px;
+        }
+
+        .pricing-features li {
+            padding: var(--spacing-xs) 0;
+            color: var(--color-text-light);
+        }
+
+        /* Testimonials */
+        .testimonial {
+            background: var(--color-surface);
+            padding: var(--spacing-lg);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+            border-left: 4px solid var(--color-accent);
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: var(--spacing-sm);
+            color: var(--color-text);
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--color-primary);
+            font-size: 14px;
+        }
+
+        .rating {
+            color: var(--color-accent);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #004D40 0%, #00695C 100%);
+            color: white;
+            padding: var(--spacing-xl);
+            border-radius: var(--radius);
+            text-align: center;
+            margin: var(--spacing-xl) 0;
+        }
+
+        .cta-section h2 {
+            color: white;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: var(--color-accent);
+            color: var(--color-primary);
+            padding: var(--spacing-sm) var(--spacing-lg);
+            border-radius: var(--radius);
+            font-weight: 700;
+            margin-top: var(--spacing-md);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+            color: var(--color-primary);
+        }
+
+        /* FAQ */
+        .faq-item {
+            background: var(--color-surface);
+            margin-bottom: var(--spacing-md);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .faq-question {
+            padding: var(--spacing-lg);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--color-primary);
+            background: var(--color-surface);
+            border: none;
+            width: 100%;
+            text-align: left;
+            transition: all 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: rgba(0, 77, 64, 0.08);
+            padding-left: calc(var(--spacing-lg) + 8px);
+        }
+
+        .faq-icon {
+            transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            display: inline-block;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            display: none;
+            padding: 0 var(--spacing-lg) var(--spacing-lg);
+            color: var(--color-text-light);
+            background: rgba(0, 77, 64, 0.02);
+            opacity: 0;
+            max-height: 0;
+            overflow: hidden;
+            transition: opacity 0.3s ease, max-height 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+            opacity: 1;
+            max-height: 500px;
+            padding: var(--spacing-lg);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--color-secondary);
+            color: white;
+            padding: var(--spacing-xl) 0 var(--spacing-lg);
+            margin-top: var(--spacing-xl);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .footer-section h4 {
+            color: white;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .footer-section a {
+            color: rgba(255,255,255,0.8);
+        }
+
+        .footer-section a:hover {
+            color: white;
+        }
+
+        .social-links {
+            display: flex;
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-sm);
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            color: white;
+            transition: background 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--color-accent);
+            color: var(--color-primary);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.2);
+            padding-top: var(--spacing-lg);
+            text-align: center;
+            font-size: 14px;
+            color: rgba(255,255,255,0.8);
+        }
+
+        .footer-bottom a {
+            color: var(--color-accent);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .pricing-card.featured {
+                transform: scale(1);
+            }
+        }
+
+        /* Loading & Animation */
+        .fade-in {
+            animation: fadeIn 0.6s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Utilities */
+        .text-center { text-align: center; }
+        .text-primary { color: var(--color-primary); }
+        .text-accent { color: var(--color-accent); }
+        .mt-lg { margin-top: var(--spacing-lg); }
+        .mb-lg { margin-bottom: var(--spacing-lg); }
+
+        /* Section Animation & Hover */
+        section {
+            animation: sectionFadeIn 0.8s ease-out forwards;
+        }
+
+        @keyframes sectionFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .prop-card,
+        .feature-card,
+        .pricing-card,
+        .testimonial,
+        .faq-item {
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .prop-card::before,
+        .feature-card::before,
+        .pricing-card::before,
+        .testimonial::before,
+        .faq-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(197, 160, 101, 0.1), transparent);
+            transition: left 0.6s ease;
+            pointer-events: none;
+        }
+
+        .prop-card:hover::before,
+        .feature-card:hover::before,
+        .pricing-card:hover::before,
+        .testimonial:hover::before,
+        .faq-item:hover::before {
+            left: 100%;
+        }
+
+        .prop-card:hover,
+        .feature-card:hover,
+        .testimonial:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 77, 64, 0.15);
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 15px 30px rgba(0, 77, 64, 0.15);
+        }
+
+        .pricing-card.featured:hover {
+            transform: translateY(-8px) scale(1.07);
+        }
+
+        .faq-item:hover {
+            box-shadow: 0 8px 20px rgba(0, 77, 64, 0.1);
+        }
+
+        /* Hero Animation */
+        .hero h1 {
+            animation: slideInDown 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .hero-subtitle {
+            animation: slideInUp 0.8s ease-out 0.2s backwards;
+        }
+
+        .hero-cta,
+        .hero-secondary-cta {
+            animation: slideInUp 0.8s ease-out 0.4s backwards;
+        }
+
+        @keyframes slideInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Grid Item Stagger Animation */
+        .value-props > *,
+        .grid-3 > *,
+        .grid-4 > * {
+            opacity: 0;
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+
+        .value-props > *:nth-child(1) { animation-delay: 0s; }
+        .value-props > *:nth-child(2) { animation-delay: 0.1s; }
+        .value-props > *:nth-child(3) { animation-delay: 0.2s; }
+        .value-props > *:nth-child(4) { animation-delay: 0.3s; }
+        .value-props > *:nth-child(5) { animation-delay: 0.4s; }
+        .value-props > *:nth-child(6) { animation-delay: 0.5s; }
+
+        .grid-3 > *:nth-child(1) { animation-delay: 0s; }
+        .grid-3 > *:nth-child(2) { animation-delay: 0.1s; }
+        .grid-3 > *:nth-child(3) { animation-delay: 0.2s; }
+        .grid-3 > *:nth-child(4) { animation-delay: 0.3s; }
+        .grid-3 > *:nth-child(5) { animation-delay: 0.4s; }
+        .grid-3 > *:nth-child(6) { animation-delay: 0.5s; }
+        .grid-3 > *:nth-child(7) { animation-delay: 0.6s; }
+        .grid-3 > *:nth-child(8) { animation-delay: 0.7s; }
+        .grid-3 > *:nth-child(9) { animation-delay: 0.8s; }
+
+        .grid-4 > *:nth-child(1) { animation-delay: 0s; }
+        .grid-4 > *:nth-child(2) { animation-delay: 0.1s; }
+        .grid-4 > *:nth-child(3) { animation-delay: 0.2s; }
+        .grid-4 > *:nth-child(4) { animation-delay: 0.3s; }
+        .grid-4 > *:nth-child(5) { animation-delay: 0.4s; }
+        .grid-4 > *:nth-child(6) { animation-delay: 0.5s; }
+        .grid-4 > *:nth-child(7) { animation-delay: 0.6s; }
+        .grid-4 > *:nth-child(8) { animation-delay: 0.7s; }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Button Pulse Animation */
+        .cta-button:active {
+            transform: scale(0.95);
+        }
+
+        .hero-cta:active,
+        .hero-secondary-cta:active {
+            transform: scale(0.95);
+        }
+
+        /* Accessibility */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0,0,0,0);
+            border-width: 0;
+        }
+        /* 1. Efek Zoom Halus saat di-Hover (Paling Populer) */
+.animasi-zoom {
+    transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.animasi-zoom:hover {
+    transform: scale(1.05); /* Membesar 5% */
+}
+
+/* 2. Efek Melayang (Floating) - Bagus untuk Hero Image */
+@keyframes floating {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); } /* Bergerak ke atas 10px */
+    100% { transform: translateY(0px); }
+}
+.animasi-float {
+    animation: floating 4s ease-in-out infinite;
+}
+
+/* 3. Efek Muncul dari Bawah (Slide Up) */
+@keyframes slideUpFade {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.animasi-muncul {
+    animation: slideUpFade 1s ease-out forwards;
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.testimonial-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: var(--shadow-sm);
+}
+
+.testimonial-author span {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.testimonial-avatar {
+    transition: transform 0.3s ease;
+}
+
+.testimonial:hover .testimonial-avatar {
+    transform: scale(1.1);
+}
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">📘 ManasikLab</div>
+                <ul class="nav-links">
+                    <li><a href="#tentang">Tentang</a></li>
+                    <li><a href="#keuntungan">Keuntungan</a></li>
+                    <li><a href="#paket">Paket</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+                <a href="https://wa.me/6289681201040?text=Halo%20ManasikLab%2C%20saya%20tertarik%20dengan%20layanan%20umrah%20Anda.%20Bisa%20informasi%20lebih%20lanjut%3F" target="_blank" class="nav-cta" title="Hubungi via WhatsApp">Chat WA</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container fade-in">
+            <h1>Umrah Sesuai Sunnah, Terencana Secara Ilmiah</h1>
+            <p class="hero-subtitle">Platform umrah terpercaya dengan perlindungan escrow, panduan fiqih mendalam, dan jaminan kualitas. Ibadah tenang, hati tenang.</p>
+            
+            <a href="https://wa.me/6289681201040?text=Saya%20ingin%20mengetahui%20lebih%20lanjut%20tentang%20paket%20umrah%20ManasikLab" target="_blank" class="hero-cta" title="Hubungi via WhatsApp">Mulai Konsultasi Gratis</a>
+            <a href="#paket" class="hero-secondary-cta">Lihat Paket Kami</a>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2 class="text-center mb-lg">Mengapa Memilih ManasikLab?</h2>
+            <div class="value-props">
+                <div class="prop-card">
+                    <div class="prop-icon">🔒</div>
+                    <h3>Escrow Protection</h3>
+                    <p>Dana Anda terlindungi sepenuhnya. Pembayaran hanya dilepaskan setelah semua kondisi terpenuhi. Amanah adalah prioritas kami.</p>
+                </div>
+                <div class="prop-card">
+                    <div class="prop-icon">📚</div>
+                    <h3>Panduan Berbasis Ilmu</h3>
+                    <p>Setiap aspek ibadah dijelaskan dengan rujukan fiqih lintas madzhab. Anda akan benar-benar memahami setiap langkah.</p>
+                </div>
+                <div class="prop-card">
+                    <div class="prop-icon">✅</div>
+                    <h3>Quality Assurance</h3>
+                    <p>Guide terlatih, hotel terverifikasi, meal berkualitas, monitoring real-time. Kualitas dijamin dari awal hingga akhir.</p>
+                </div>
+                <div class="prop-card">
+                    <div class="prop-icon">❤️</div>
+                    <h3>Dukungan 24/7</h3>
+                    <p>Tim ManasikLab siap membantu Anda kapan saja. Tidak ada pertanyaan yang terlalu kecil atau masalah yang tidak terselesaikan.</p>
+                </div>
+                <div class="prop-card">
+                    <div class="prop-icon">💰</div>
+                    <h3>Transparansi Harga</h3>
+                    <p>Breakdown biaya lengkap. Tidak ada hidden charges. Apa yang Anda lihat adalah apa yang Anda bayar.</p>
+                </div>
+                <div class="prop-card">
+                    <div class="prop-icon">👥</div>
+                    <h3>Komunitas Alumni</h3>
+                    <p>Bergabunglah dengan ribuan jamaah ManasikLab. Sharing pengalaman, tips, dan dukungan sesama traveler.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="alt-bg" id="tentang">
+        <div class="container">
+            <div class="grid-2">
+                <div style="display: flex; justify-content: center;">
+                    <img class="animasi-zoom" src="https://saudipedia.com/en/saudipediaen/uploads/images/2024/05/29/71529.jpg" alt="Tentang ManasikLab" style="max-width: 100%; height: auto; border-radius: var(--radius); box-shadow: var(--shadow-md); margin-bottom: var(--spacing-lg);">
+                </div>
+                <div>
+                    <h2>Tentang ManasikLab</h2>
+                    <p>ManasikLab adalah <strong>Platform Intermediary Escrow</strong> yang menghubungkan calon jamaah dengan mitra PPIU berlisensi. Kami bukan sekadar biro perjalanan—kami adalah <strong>"Laboratorium Perencanaan Ibadah"</strong>.</p>
+                    
+                    <h3 style="margin-top: var(--spacing-lg); color: var(--color-primary);">Misi Kami (EES Framework)</h3>
+                    <ul class="checklist">
+                        <li><strong>Educate:</strong> Memberikan pengetahuan fiqih mendalam tentang umrah</li>
+                        <li><strong>Engineer:</strong> Menyediakan tools dan teknologi untuk persiapan terukur</li>
+                        <li><strong>Serve:</strong> Menawarkan layanan berkualitas tinggi dengan transparansi penuh</li>
+                    </ul>
+                </div>
+                <div style="background: var(--color-surface); padding: var(--spacing-lg); border-radius: var(--radius); box-shadow: var(--shadow-md);">
+                    <h3 style="color: var(--color-primary);">Prinsip Inti Kami (ILMIC)</h3>
+                    <div style="margin-bottom: var(--spacing-md);">
+                        <h4 style="font-size: 16px; color: var(--color-primary);">🕌 ILMI (Berbasis Ilmu)</h4>
+                        <p style="font-size: 14px; margin-bottom: 0;">Setiap aktivitas didukung dalil fiqih yang jelas.</p>
+                    </div>
+                    <div style="margin-bottom: var(--spacing-md);">
+                        <h4 style="font-size: 16px; color: var(--color-primary);">📢 AMANAH (Transparansi Radikal)</h4>
+                        <p style="font-size: 14px; margin-bottom: 0;">Breakdown biaya detail, tidak ada hidden charges.</p>
+                    </div>
+                    <div style="margin-bottom: var(--spacing-md);">
+                        <h4 style="font-size: 16px; color: var(--color-primary);">⚡ DAQIQ (Presisi Tinggi)</h4>
+                        <p style="font-size: 14px; margin-bottom: 0;">Akurasi dalam setiap detail: jadwal, lokasi, data.</p>
+                    </div>
+                    <div>
+                        <h4 style="font-size: 16px; color: var(--color-primary);">😌 TENANG (Peace of Mind)</h4>
+                        <p style="font-size: 14px; margin-bottom: 0;">Fokus ibadah, ManasikLab urus sisanya.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="keuntungan" style="display: flex; justify-content: center;">
+        <div class="container">
+            <div style="display: flex; justify-content: center; margin-bottom: var(--spacing-lg);">
+                <img class="animasi-zoom" src="https://cms-admin.luceco.com/media/h4rn5uoz/header_0040_mecca.jpg" alt="Keuntungan Manasiklab" style="width: 100%; max-width: 1200px; max-height: 250px; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow-md);">
+            </div>
+            <h2 class="text-center mb-lg">Apa yang Anda Dapatkan dengan ManasikLab?</h2>
+            <div class="grid-3">
+                <div class="feature-card">
+                    <div class="feature-number">1</div>
+                    <h3>Perlindungan Escrow</h3>
+                    <p style="font-size: 14px;">Dana Anda disimpan di rekening escrow terpisah. Pembayaran hanya dilakukan setelah semua syarat terpenuhi (visa disetujui, akomodasi dikonfirmasi, dokumentasi lengkap).</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">2</div>
+                    <h3>Guide Bersertifikat</h3>
+                    <p style="font-size: 14px;">Semua guide ManasikLab menjalani program sertifikasi 40-60 jam: fiqih umrah, customer service, kesehatan & keselamatan, teknologi. 100% terlatih sebelum keberangkatan.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">3</div>
+                    <h3>Screening Kesehatan</h3>
+                    <p style="font-size: 14px;">Pemeriksaan medis gratis di klinik partner. Coaching kesehatan personal, verifikasi vaksinasi, dan manajemen obat-obatan khusus disesuaikan kebutuhan Anda.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">4</div>
+                    <h3>Quality Assurance 24/7</h3>
+                    <p style="font-size: 14px;">Tim ManasikLab memonitor setiap aspek perjalanan Anda. Check-in harian, quality checkpoints di Arafah & Sa'i, issue escalation system bertingkat.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">5</div>
+                    <h3>Asuransi Comprehensive</h3>
+                    <p style="font-size: 14px;">Perlindungan medical emergency, evakuasi medis, kematian, dan perjalanan. Coverage lengkap sehingga Anda bisa fokus beribadah.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">6</div>
+                    <h3>Transparansi Harga 100%</h3>
+                    <p style="font-size: 14px;">Setiap rupiah dijelaskan: flight, hotel, meal, visa, guide, insurance, admin. Price lock guarantee—harga tidak berubah setelah Anda booking.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">7</div>
+                    <h3>Community Lifetime</h3>
+                    <p style="font-size: 14px;">Akses selamanya ke alumni WhatsApp group, tips berkelanjutan, exclusive webinar, dan kesempatan referral dengan reward menarik.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">8</div>
+                    <h3>Panduan Fiqih Mendalam</h3>
+                    <p style="font-size: 14px;">Materi pembelajaran fiqih umrah berbasis ilmu lintas madzhab. Anda akan tahu (bukan hanya melakukan)—rukun, wajib, sunah, common mistakes.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">9</div>
+                    <h3>Support Responsif</h3>
+                    <p style="font-size: 14px;">Respon WhatsApp <1 jam (jam kerja), email <4 jam. Issue resolution SLA: 95% selesai dalam 7 hari. Tidak ada pertanyaan yang terlupakan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="alt-bg">
+        <div class="container">
+            <div style="display: flex; justify-content: center; margin-bottom: var(--spacing-lg);">
+                <img class="animasi-zoom" src="https://cms-admin.luceco.com/media/h4rn5uoz/header_0040_mecca.jpg" alt="Proses 3 Fase Manasiklab" style="width: 100%; max-width: 1200px; max-height: 250px; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow-md);">
+            </div>
+            <h2 class="text-center mb-lg">Proses Manasiklab: 3 Fase Perjalanan Anda</h2>
+            <div class="grid-3">
+                <div style="background: var(--color-surface); padding: var(--spacing-lg); border-radius: var(--radius); box-shadow: var(--shadow-sm); border-top: 4px solid var(--color-primary);">
+                    <div style="font-size: 36px; margin-bottom: var(--spacing-sm);">📋</div>
+                    <h3 style="color: var(--color-primary);">Fase 1: Pre-Trip (4-8 Minggu)</h3>
+                    <ul style="font-size: 14px; color: var(--color-text-light); list-style-position: inside;">
+                        <li>✓ Screening kesehatan gratis</li>
+                        <li>✓ Verifikasi dokumen lengkap</li>
+                        <li>✓ Coaching vaksinasi & persiapan</li>
+                        <li>✓ WhatsApp group formation</li>
+                        <li>✓ Escrow payment confirmation</li>
+                    </ul>
+                </div>
+                <div style="background: var(--color-surface); padding: var(--spacing-lg); border-radius: var(--radius); box-shadow: var(--shadow-sm); border-top: 4px solid var(--color-accent);">
+                    <div style="font-size: 36px; margin-bottom: var(--spacing-sm);">🕌</div>
+                    <h3 style="color: var(--color-primary);">Fase 2: During Trip (9-14 Hari)</h3>
+                    <ul style="font-size: 14px; color: var(--color-text-light); list-style-position: inside;">
+                        <li>✓ Daily check-in & monitoring</li>
+                        <li>✓ Quality checkpoints (Arafah, Sa'i)</li>
+                        <li>✓ Health & safety supervision</li>
+                        <li>✓ 24/7 support WhatsApp</li>
+                        <li>✓ Issue escalation if needed</li>
+                    </ul>
+                </div>
+                <div style="background: var(--color-surface); padding: var(--spacing-lg); border-radius: var(--radius); box-shadow: var(--shadow-sm); border-top: 4px solid var(--color-success);">
+                    <div style="font-size: 36px; margin-bottom: var(--spacing-sm);">🌟</div>
+                    <h3 style="color: var(--color-primary);">Fase 3: Post-Trip (3 Hari)</h3>
+                    <ul style="font-size: 14px; color: var(--color-text-light); list-style-position: inside;">
+                        <li>✓ Satisfaction survey</li>
+                        <li>✓ Dispute resolution (SLA 7 hari)</li>
+                        <li>✓ Alumni community invitation</li>
+                        <li>✓ Referral incentive offer</li>
+                        <li>✓ Continuous support access</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="paket">
+        <div class="container">
+            <div style="display: flex; justify-content: center; margin-bottom: var(--spacing-lg);">
+                <img class="animasi-zoom" src="https://d3sftlgbtusmnv.cloudfront.net/blog/wp-content/uploads/2025/01/Biggest-Mosque-In-The-World-Cover-Photo.jpg" alt="Paket Umrah" style="width: 100%; max-width: 1200px; max-height: 250px; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow-md);">
+            </div>
+            <h2 class="text-center mb-lg">Paket Umrah ManasikLab 2026</h2>
+            <p class="text-center" style="margin-bottom: var(--spacing-lg); color: var(--color-text-light); max-width: 600px; margin-left: auto; margin-right: auto;">
+                Kami menawarkan paket berkualitas tinggi dengan harga yang wajar. Tidak kompromis pada kualitas, transparansi, atau keamanan dana Anda.
+            </p>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Paket Group Standard</h3>
+                    <div class="price">Rp29<span class="price-unit">per orang</span></div>
+                    <p style="font-size: 14px; color: var(--color-text-light); margin-bottom: var(--spacing-md);">Paket paling populer</p>
+                    <ul class="checklist" style="text-align: left; margin-bottom: var(--spacing-md);">
+                        <li style="font-size: 14px;">Durasi 9-14 hari</li>
+                        <li style="font-size: 14px;">Kelompok 15-20 orang</li>
+                        <li style="font-size: 14px;">Hotel 3-bintang (~2km Haram)</li>
+                        <li style="font-size: 14px;">Flight economy standard</li>
+                        <li style="font-size: 14px;">Makanan halal berkualitas</li>
+                        <li style="font-size: 14px;">Guide bersertifikat</li>
+                        <li style="font-size: 14px;">Escrow protection 100%</li>
+                        <li style="font-size: 14px;">Asuransi comprehensive</li>
+                    </ul>
+                    <a href="https://wa.me/6289681201040?text=Saya%20tertarik%20dengan%20Paket%20Group%20Standard.%20Bisa%20konsultasi%20lebih%20lanjut%3F" target="_blank" class="cta-button" title="Chat WhatsApp">Konsultasi Gratis</a>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>Paket Group Premium</h3>
+                    <div class="price">Rp35<span class="price-unit">per orang</span></div>
+                    <p style="font-size: 14px; color: var(--color-text-light); margin-bottom: var(--spacing-md);">Eksklusif & komfort</p>
+                    <ul class="checklist" style="text-align: left; margin-bottom: var(--spacing-md);">
+                        <li style="font-size: 14px;">Semua paket standard +</li>
+                        <li style="font-size: 14px;">Hotel 4-bintang premium</li>
+                        <li style="font-size: 14px;">Flight full-service</li>
+                        <li style="font-size: 14px;">Meal variasi premium</li>
+                        <li style="font-size: 14px;">Airport pickup included</li>
+                        <li style="font-size: 14px;">City tours optional</li>
+                        <li style="font-size: 14px;">Priority support</li>
+                    </ul>
+                    <a href="https://wa.me/6289681201040?text=Saya%20tertarik%20dengan%20Paket%20Group%20Premium.%20Bisa%20konsultasi%3F" target="_blank" class="cta-button" title="Chat WhatsApp">Konsultasi Gratis</a>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>Paket Custom VIP</h3>
+                    <div class="price">Rp40<span class="price-unit">dari per orang</span></div>
+                    <p style="font-size: 14px; color: var(--color-text-light); margin-bottom: var(--spacing-md);">Fleksibel & personal</p>
+                    <ul class="checklist" style="text-align: left; margin-bottom: var(--spacing-md);">
+                        <li style="font-size: 14px;">Durasi custom (15-30 hari)</li>
+                        <li style="font-size: 14px;">Kelompok kecil (5-10 orang)</li>
+                        <li style="font-size: 14px;">Hotel & flight custom</li>
+                        <li style="font-size: 14px;">Itinerary fully customizable</li>
+                        <li style="font-size: 14px;">Guide dedicated personal</li>
+                        <li style="font-size: 14px;">Mobility support elderly</li>
+                        <li style="font-size: 14px;">VIP treatment end-to-end</li>
+                    </ul>
+                    <a href="https://wa.me/6289681201040?text=Saya%20tertarik%20dengan%20Paket%20Custom%20VIP.%20Bisa%20diskusi%20detail%3F" target="_blank" class="cta-button" title="Chat WhatsApp">Konsultasi Gratis</a>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>Paket Corporate</h3>
+                    <div class="price">Rp25<span class="price-unit">per orang (bulk)</span></div>
+                    <p style="font-size: 14px; color: var(--color-text-light); margin-bottom: var(--spacing-md);">Untuk perusahaan</p>
+                    <ul class="checklist" style="text-align: left; margin-bottom: var(--spacing-md);">
+                        <li style="font-size: 14px;">Kelompok 50+ orang</li>
+                        <li style="font-size: 14px;">Bulk discount significant</li>
+                        <li style="font-size: 14px;">Paket standard/premium</li>
+                        <li style="font-size: 14px;">Corporate briefing included</li>
+                        <li style="font-size: 14px;">Team photos & videos</li>
+                        <li style="font-size: 14px;">Alumni corporate network</li>
+                        <li style="font-size: 14px;">Flexible payment terms</li>
+                    </ul>
+                    <a href="https://wa.me/6289681201040?text=Saya%20dari%20perusahaan%20dan%20tertarik%20Paket%20Corporate.%20Bisa%20penawaran%3F" target="_blank" class="cta-button" title="Chat WhatsApp">Konsultasi Gratis</a>
+                </div>
+            </div>
+
+            <div style="background: rgba(0, 77, 64, 0.05); padding: var(--spacing-lg); border-radius: var(--radius); margin-top: var(--spacing-lg); border-left: 4px solid var(--color-primary);">
+                <h3 style="color: var(--color-primary); margin-top: 0;">💰 Mengapa Harga ManasikLab Lebih Tinggi dari PPIU Biasa?</h3>
+                <p style="font-size: 14px; margin-bottom: var(--spacing-sm);"><strong>Escrow Protection (Rp2 juta value):</strong> Dana Anda aman 100%</p>
+                <p style="font-size: 14px; margin-bottom: var(--spacing-sm);"><strong>Fiqih Authority (Rp2 juta value):</strong> Edukasi mendalam, bukan hanya eksekusi</p>
+                <p style="font-size: 14px; margin-bottom: var(--spacing-sm);"><strong>Quality Assurance (Rp2 juta value):</strong> Guide terlatih, monitoring real-time</p>
+                <p style="font-size: 14px; margin-bottom: var(--spacing-sm);"><strong>Health & Support (Rp2 juta value):</strong> Screening gratis, 24/7 support</p>
+                <p style="font-size: 14px; margin-bottom: 0;"><strong>Transparansi Radikal (Priceless):</strong> Tidak ada hidden charges, akad jelas</p>
+            </div>
+        </div>
+    </section>
+
+<section class="alt-bg">
+    <div class="container">
+
+        <!-- Header Image -->
+        <div style="display: flex; justify-content: center; margin-bottom: var(--spacing-lg);">
+            <img class="animasi-zoom"
+                 src="https://www.myislaam.com/wp-content/uploads/2024/12/kabah-2.jpg"
+                 alt="Testimoni Alumni ManasikLab"
+                 style="width: 100%; max-width: 1200px; max-height: 250px; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow-md);">
+        </div>
+
+        <!-- Title -->
+        <h2 class="text-center mb-lg">Apa Kata Alumni ManasikLab?</h2>
+
+        <!-- Testimonials -->
+        <div class="grid-3">
+
+            <div class="testimonial">
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">
+                    "Pertama kali saya merasakan umrah yang benar-benar tenang. Escrow membuat saya tidak khawatir dana, guide yang ilmiah membuat saya paham setiap langkah. Terima kasih ManasikLab!"
+                </p>
+                <div class="testimonial-author">
+                    <img src="https://www.myislaam.com/wp-content/uploads/2024/12/kabah-2.jpg"
+                         alt="Alumni ManasikLab"
+                         class="testimonial-avatar">
+                    <div>
+                        <strong>Ibu Siti</strong><br>
+                        <span>Jakarta (Umrah 2025)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial">
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">
+                    "Saya membandingkan 5 travel sebelum pilih ManasikLab. Transparansi harganya jelas banget, dan tim support mereka super responsif. Rekomendasi 100% untuk keluarga saya."
+                </p>
+                <div class="testimonial-author">
+                    <img src="https://www.myislaam.com/wp-content/uploads/2024/12/kabah-2.jpg"
+                         alt="Alumni ManasikLab"
+                         class="testimonial-avatar">
+                    <div>
+                        <strong>Bapak Ahmad</strong><br>
+                        <span>Surabaya (Umrah 2025)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial">
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">
+                    "Guide ManasikLab bukan hanya jemput-jemput, tapi benar-benar mengajar fiqih umrah. Saya paham kenapa rukun ini harus begini. Investasi terbaik untuk ibadah saya."
+                </p>
+                <div class="testimonial-author">
+                    <img src="https://www.myislaam.com/wp-content/uploads/2024/12/kabah-2.jpg"
+                         alt="Alumni ManasikLab"
+                         class="testimonial-avatar">
+                    <div>
+                        <strong>Ibu Dewi</strong><br>
+                        <span>Bandung (Umrah 2025)</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+    <section>
+        <div class="container">
+            <div style="display: flex; justify-content: center; margin-bottom: var(--spacing-lg);">
+                <img class="animasi-zoom" src="https://c7c8edde.delivery.rocketcdn.me/wp-content/uploads/2009/03/kaba.jpg" alt="Kepercayaan ManasikLab" style="width: 100%; max-width: 1200px; max-height: 250px; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow-md);">
+            </div>
+            <h2 class="text-center mb-lg">Kenapa Anda Bisa Percaya ManasikLab?</h2>
+            <div class="grid-4">
+                <div class="feature-card text-center">
+                    <div style="font-size: 40px; margin-bottom: var(--spacing-sm);">🔒</div>
+                    <h4>Escrow Banking</h4>
+                    <p style="font-size: 14px;">Rekening escrow terpisah, perlindungan 100% dari fraud atau misuse dana.</p>
+                </div>
+                <div class="feature-card text-center">
+                    <div style="font-size: 40px; margin-bottom: var(--spacing-sm);">📋</div>
+                    <h4>PPIU Berlisensi</h4>
+                    <p style="font-size: 14px;">Bermitra hanya dengan PPIU resmi Kemenag yang telah diaudit dan diverifikasi.</p>
+                </div>
+                <div class="feature-card text-center">
+                    <div style="font-size: 40px; margin-bottom: var(--spacing-sm);">👨‍⚕️</div>
+                    <h4>Medical Partner</h4>
+                    <p style="font-size: 14px;">Kerjasama dengan klinik dan rumah sakit terpercaya untuk screening kesehatan.</p>
+                </div>
+                <div class="feature-card text-center">
+                    <div style="font-size: 40px; margin-bottom: var(--spacing-sm);">⚖️</div>
+                    <h4>Legal Clarity</h4>
+                    <p style="font-size: 14px;">Kontrak detail, terms jelas, dispute resolution transparan sesuai hukum.</p>
+                </div>
+                <div class="feature-card text-center">
+                    <div style="font-size: 40px; margin-bottom: var(--spacing-sm);">📊</div>
+                    <h4>Rating System</h4>
+                    <p style="font-size: 14px;">Sistem rating transparan dari alumni nyata. Anda bisa lihat kepuasan customer.</p>
+                </div>
+                <div class="feature-card text-center">
+                    <div style="font-size: 40px; margin-bottom: var(--spacing-sm);">🎓</div>
+                    <h4>Guide Certification</h4>
+                    <p style="font-size: 14px;">Semua guide lulus program 40+ jam: fiqih, customer service, kesehatan.</p>
+                </div>
+                <div class="feature-card text-center">
+                    <div style="font-size: 40px; margin-bottom: var(--spacing-sm);">🛡️</div>
+                    <h4>Insurance Backup</h4>
+                    <p style="font-size: 14px;">Perlindungan asuransi comprehensive: medical, evakuasi, kematian, perjalanan.</p>
+                </div>
+                <div class="feature-card text-center">
+                    <div style="font-size: 40px; margin-bottom: var(--spacing-sm);">🌱</div>
+                    <h4>5+ Tahun Track Record</h4>
+                    <p style="font-size: 14px;">Founding team berpengalaman dalam industri umrah dan travel dengan reputasi baik.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="alt-bg" id="faq">
+        <div class="container">
+            <div style="display: flex; justify-content: center; margin-bottom: var(--spacing-lg);">
+                <img class="animasi-zoom" src="https://saudipedia.com/en/saudipediaen/uploads/images/2024/05/29/71529.jpg" alt="FAQ ManasikLab" style="width: 100%; max-width: 1200px; max-height: 250px; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow-md);">
+            </div>
+            <h2 class="text-center mb-lg">Pertanyaan yang Sering Diajukan</h2>
+            
+            <div style="max-width: 700px; margin: 0 auto;">
+                <div class="faq-item active">
+                    <button class="faq-question">
+                        <span>Apa itu escrow dan bagaimana cara kerjanya?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Escrow adalah rekening pihak ketiga yang menyimpan dana Anda dengan aman. Saat Anda booking umrah ManasikLab, uang Anda masuk ke rekening escrow (bukan ke rekening ManasikLab langsung). Uang hanya dilepaskan ke PPIU setelah semua kondisi terpenuhi: visa disetujui, dokumen lengkap, akomodasi dikonfirmasi. Jika ada masalah, uang bisa dikembalikan penuh kepada Anda. Ini melindungi Anda dari fraud atau penyelewengan dana.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Berapa lama waktu persiapan sebelum keberangkatan?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Kami merekomendasikan minimal 4-8 minggu untuk persiapan optimal. Waktu ini cukup untuk: screening kesehatan, verifikasi dokumen, vaksinasi, coaching persiapan, pembentukan WhatsApp group, dan konfirmasi escrow. Jika Anda terburu-buru, kami bisa mempercepat proses, namun yang ideal adalah 2 bulan sebelum keberangkatan untuk kualitas terbaik.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Apakah umrah aman untuk lansia atau yang memiliki kondisi kesehatan khusus?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ya, aman—dengan persiapan yang tepat. Kami menyediakan: screening kesehatan gratis untuk semua kondisi, coaching kesehatan personal, manajemen obat terkoordinasi, guide yang terlatih mobilitas khusus lansia, dan asuransi yang cover medical emergency. Untuk kasus khusus, kami konsultasi dengan dokter mitra untuk memastikan kesiapan Anda sebelum keberangkatan. Banyak alumni kami 60+ tahun yang umrah lancar dan puas.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Biaya harga sudah termasuk apa saja? Ada biaya tambahan tidak?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Paket harga sudah all-inclusive: flight, hotel, meals, visa, guide, asuransi medical, screening kesehatan, dan 24/7 support. Breakdown detail ada di kontrak. Yang TIDAK termasuk: keperluan pribadi (oleh-oleh, belanja souvenir), tips guide (optional), dan aktivitas tambahan di luar itinerary resmi. Kami guarantee: price lock, tidak ada hidden charges, transparansi 100%.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Bagaimana jika saya tidak puas atau ada masalah selama perjalanan?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Tim ManasikLab tersedia 24/7 untuk membantu. Respon WhatsApp <1 jam (jam kerja), email <4 jam. Untuk masalah sedang (e.g., meal quality, schedule adjustment), guide+ PPIU manager handle dalam <24 jam. Untuk masalah besar (e.g., medical emergency, major dissatisfaction), kami eskalasi ke tim kami dan insurance company untuk resolusi cepat. SLA kami: 95% masalah selesai dalam 7 hari. Jika tidak puas, Anda bisa mengajukan klaim refund atau kompensasi sesuai kontrak.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Apakah ManasikLab punya izin resmi? Apa jaminannya bukan penipuan?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>ManasikLab adalah platform intermediary (bukan biro perjalanan), jadi tidak butuh izin PPIU sendiri. Kami bekerja hanya dengan PPIU mitra yang sudah berlisensi resmi Kemenag. Jaminan keamanan kami: (1) Escrow banking untuk perlindungan dana, (2) Legal contract detail dengan klausul jelas, (3) Partnership agreement dengan PPIU yang terverifikasi, (4) Insurance backup comprehensive, (5) Rating transparency dari alumni nyata. Anda bisa verifikasi PPIU mitra kami di SIMPU (sistem Kemenag).</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Bagaimana sistem pembayaran dan cicilan?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Standard payment: 30% DP saat booking → 50% setelah visa disetujui → 20% sebelum keberangkatan. Escrow dipegang sampai semua kondisi terpenuhi. Kami juga menawarkan cicilan 3-6 bulan via mitra fintech (dengan bunga sesuai agreement). Untuk corporate/bulk, kami fleksibel: 50% down, 50% on completion.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Apakah ada jadwal umrah kapan-kapan atau harus mengikuti jadwal tertentu?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Umrah bisa dilakukan kapan saja sepanjang tahun (tidak seperti haji yang fixed Zulhijah). ManasikLab membuka beberapa batch grup: Q1-Q4 setiap tahun. Untuk paket custom/VIP, Anda bisa request jadwal sesuai kebutuhan (asalkan koordinasi dengan PPIU mitra dan ketersediaan guide). Lebih banyak informasi jadwal grup 2026? Hubungi kami via WhatsApp.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Apa manfaat bergabung alumni community ManasikLab?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Alumni ManasikLab mendapat akses seumur hidup ke: (1) WhatsApp group alumni untuk sharing tips & experience, (2) Exclusive webinar & content baru tentang umrah, (3) Referral incentive: Rp500K discount code untuk setiap teman yang Anda ajak bergabung, (4) Priority support dan special offer untuk umrah berikutnya. Community kami adalah aset jangka panjang—bukan hanya transaksional.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Bagaimana cara booking dan apa langkah pertama?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p><strong>Langkah 1:</strong> Chat WhatsApp kami (klik tombol "Chat WA" atau hubungi 089681201040). <strong>Langkah 2:</strong> Diskusi kebutuhan Anda (paket, jadwal, budget, kondisi khusus). <strong>Langkah 3:</strong> Kami kirim proposal detail + kontrak. <strong>Langkah 4:</strong> Sign kontrak, transfer DP 30%. <strong>Langkah 5:</strong> Proses visa + screening kesehatan. <strong>Langkah 6:</strong> Siap keberangkatan! Setiap step kami ada tim dedicated untuk support Anda.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <h2>Siap untuk Umrah yang Tenang dan Bermakna?</h2>
+            <p style="font-size: 18px; margin-bottom: 0; opacity: 0.95;">Konsultasi gratis dengan tim ManasikLab. Tidak ada kewajiban, hanya informasi jujur dan transparansi.</p>
+            <a href="https://wa.me/6289681201040?text=Halo%20ManasikLab%2C%20saya%20ingin%20konsultasi%20gratis%20tentang%20umrah%202026.%20Bisakah%20kita%20diskusi%3F" target="_blank" class="cta-button" title="Chat WhatsApp">Hubungi Tim ManasikLab via WhatsApp</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Tentang ManasikLab</h4>
+                    <p style="font-size: 14px;">Platform umrah terpercaya dengan perlindungan escrow, panduan fiqih mendalam, dan jaminan kualitas. Ibadah tenang, hati tenang.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/manasiklab" target="_blank" rel="noopener noreferrer" title="Instagram">📷</a>
+                        <a href="https://youtube.com/@ManasikLab" target="_blank" rel="noopener noreferrer" title="YouTube">🎥</a>
+                        <a href="https://facebook.com/manasiklab" target="_blank" rel="noopener noreferrer" title="Facebook">f</a>
+                        <a href="https://wa.me/6289681201040" target="_blank" rel="noopener noreferrer" title="WhatsApp">💬</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="#tentang">Tentang</a></li>
+                        <li><a href="#keuntungan">Keuntungan</a></li>
+                        <li><a href="#paket">Paket & Harga</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <ul style="font-size: 14px;">
+                        <li>📞 WhatsApp: <a href="https://wa.me/6289681201040" target="_blank" rel="noopener noreferrer">0896-8120-1040</a></li>
+                        <li>📧 Email: <a href="mailto:hello@manasiklab.com">hello@manasiklab.com</a></li>
+                        <li>🌐 Website: <a href="https://manasiklab.com" target="_blank" rel="noopener noreferrer">manasiklab.com</a></li>
+                        <li>📍 Jam Operasional: Senin-Sabtu, 08:00-18:00 WIB</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kepercayaan & Keamanan</h4>
+                    <ul style="font-size: 14px;">
+                        <li>✓ Escrow Banking Protection</li>
+                        <li>✓ PPIU Berlisensi Kemenag</li>
+                        <li>✓ Asuransi Comprehensive</li>
+                        <li>✓ Kontrak Legal Transparan</li>
+                        <li>✓ Guide Bersertifikat</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p style="margin-bottom: var(--spacing-sm);">&copy; 2026 <a href="https://manasiklab.com" target="_blank" rel="noopener noreferrer" title="ManasikLab">ManasikLab.com</a>. All rights reserved.</p>
+                <p style="margin-bottom: 0; font-size: 12px;">Supported by <a href="https://umkmgodigital.com/jasa-seo-website/" target="_blank" rel="noopener noreferrer" title="Prestige Web Architect">Prestige Web Architect</a> | Laboratorium Perencanaan Ibadah</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "ManasikLab",
+        "description": "Platform umrah terpercaya dengan perlindungan escrow, panduan fiqih mendalam, dan jaminan kualitas",
+        "url": "https://manasiklab.com",
+        "telephone": "+62-896-8120-1040",
+        "email": "hello@manasiklab.com",
+        "image": "https://manasiklab.com/og-image.png",
+        "logo": "https://manasiklab.com/logo.png",
+        "sameAs": [
+            "https://instagram.com/manasiklab",
+            "https://youtube.com/@ManasikLab",
+            "https://facebook.com/manasiklab"
+        ],
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "ID"
+        },
+        "areaServed": {
+            "@type": "Country",
+            "name": "Indonesia"
+        },
+        "priceRange": "Rp29000000 - Rp40000000",
+        "service": {
+            "@type": "Service",
+            "name": "Paket Umrah",
+            "description": "Paket umrah dengan escrow protection, fiqih education, quality assurance"
+        },
+        "review": {
+            "@type": "Review",
+            "ratingValue": "5",
+            "reviewCount": "100"
+        }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://manasiklab.com"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Tentang",
+                "item": "https://manasiklab.com#tentang"
+            },
+            {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Paket & Harga",
+                "item": "https://manasiklab.com#paket"
+            },
+            {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "FAQ",
+                "item": "https://manasiklab.com#faq"
+            }
+        ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Apa itu escrow dan bagaimana cara kerjanya?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Escrow adalah rekening pihak ketiga yang menyimpan dana Anda dengan aman. Saat Anda booking umrah ManasikLab, uang Anda masuk ke rekening escrow. Uang hanya dilepaskan ke PPIU setelah semua kondisi terpenuhi."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Berapa biaya umrah ManasikLab?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Paket Group Standard Rp29 juta, Premium Rp35 juta, Custom VIP Rp40 juta per orang. Semua harga all-inclusive dengan escrow protection dan asuransi comprehensive."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Apakah ada hidden charges?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Tidak ada hidden charges. Kami berkomitmen pada transparansi 100%. Setiap rupiah dijelaskan detail di kontrak dengan price lock guarantee."
+                }
+            }
+        ]
+    }
+    </script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqItems = document.querySelectorAll('.faq-item');
+            
+            faqItems.forEach(item => {
+                const button = item.querySelector('.faq-question');
+                
+                if (button) {
+                    button.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        
+                        // Close other items
+                        faqItems.forEach(otherItem => {
+                            if (otherItem !== item) {
+                                otherItem.classList.remove('active');
+                            }
+                        });
+                        
+                        // Toggle current item
+                        item.classList.toggle('active');
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
